@@ -1,6 +1,6 @@
 <body>
     <header>
-        <h1>Welcome to My Datbase Page</h1>
+        <h1>Welcome to My Personal Page</h1>
     </header>
     <div class="container">
         <section class="about-me">
